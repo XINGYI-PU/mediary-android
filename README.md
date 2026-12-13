@@ -1,4 +1,4 @@
-# Mediary · Android 体验版
+# Mediary · Android 私有开发仓库
 
 按时间安排用药计划，记录每次服用或跳过的情况，按日期回看历史。支持中文、English 和 한국어。
 
@@ -10,6 +10,37 @@
 | 安装包 | 65.3 MiB（68,485,885 字节），构建于 2026-10-30 |
 | 应用标识 | `com.medidiary.app` · versionCode 3 |
 | 签名 | 开发证书，APK 签名方案 v2 |
+
+## 私有源码与部署文件
+
+本仓库仅对获授权成员开放。上方 APK 是 2026-10-30 的体验版，当前源码包含此后的修改。下载历史安装包请使用 [Release 附件](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)。
+
+| 路径 | 内容 |
+| --- | --- |
+| [mobile/](mobile/README.md) | Expo、React Native 和 TypeScript 应用，含资源、自动化测试、构建脚本及 Android 原生工程 |
+| [mobile/modules/](mobile/modules/) | 精确闹钟权限原生模块 |
+| [mobile/backend/](mobile/backend/README.md) | Supabase 本地开发配置、启动脚本和[云端接入说明](mobile/backend/CLOUD-SETUP.md) |
+| [数据库迁移](mobile/backend/supabase/migrations/20261013000100_mediary_modes.sql) | PostgreSQL 表、行级访问策略和原子写入函数 |
+| [deployment/account-service/](deployment/account-service/README.md) | Python 账号服务、测试、配置生成脚本和 systemd 服务文件 |
+| [deployment/email-templates/](deployment/email-templates/README.md) | 注册验证、找回密码和变更邮箱模板 |
+
+### 开发与验证
+
+在仓库根目录执行以下命令。访客模式可在未配置云端时使用。
+
+```sh
+cd mobile
+npm ci
+npm run typecheck
+npm run lint
+npm test
+```
+
+启用账号模式时，按 [环境变量示例](mobile/.env.example) 在本机创建 `mobile/.env.local`，仅填写客户端可公开的配置。服务器凭据须单独配置。仓库不含线上数据库、用户数据、签名密钥或本机环境文件。Android 构建前需在本机准备与 Gradle 配置匹配的开发签名文件 `mobile/android/app/debug.keystore`。
+
+在 Python 虚拟环境中切换至 `deployment/account-service/`，运行 `python -m pip install -r requirements.txt` 和 `python -m unittest test_app`。部署前请核对已有数据库的迁移记录及邮件服务配置。
+
+`cloudfunctions/api/domain.js` 和 `miniprogram/utils/locales.js` 是共享规则和翻译的快照，用于测试与手动同步。许可见 [SHARED-LICENSE.txt](SHARED-LICENSE.txt)。Expo 原始许可见 [mobile/LICENSE](mobile/LICENSE)。
 
 ## 安装与使用
 
@@ -38,4 +69,4 @@
 
 [微信小程序源码](https://github.com/XINGYI-PU/mediary-miniprogram)采用 MIT 许可证。
 
-**Mediary Android 应用闭源。** 本仓库仅提供安装包、校验文件与使用说明。小程序的 MIT 许可证不适用于整个 Android 应用。第三方组件及复用的开源代码保留各自许可。
+**Mediary Android 应用闭源。** 未经授权请勿分发应用源码或服务器配置。小程序的 MIT 许可证不适用于整个 Android 应用。第三方组件及复用的开源代码保留各自许可。

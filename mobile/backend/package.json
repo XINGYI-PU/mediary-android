@@ -1,0 +1,17 @@
+{
+  "name": "medi-diary-local-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Isolated Docker-backed Supabase development services for Medi Diary",
+  "scripts": {
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1 -Action Start",
+    "stop": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1 -Action Stop",
+    "status": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1 -Action Status",
+    "check": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1 -Action Check",
+    "mobile:env": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1 -Action MobileEnv",
+    "mobile:usb": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1 -Action MobileUsb"
+  },
+  "devDependencies": {
+    "supabase": "2.119.0"
+  }
+}

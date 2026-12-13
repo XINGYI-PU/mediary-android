@@ -1,0 +1,17 @@
+export type Timezone = { name?: string; offsetMinutes: number };
+export type Plan = { id: string; name: string; dose: string; times: string[]; startDate: string; endDate: string; note: string; active: boolean; timeLabels?: Record<string,string> };
+export type MedicationRecord = { id:string; planId:string; name:string; dose:string; note:string; date:string; time:string; status:'taken'|'skipped'; recordedAt:number; recordedLocal:string; timezone:Timezone };
+export function deviceTimezone(): Timezone;
+export function validateTimezone(value: Timezone): Timezone;
+export function localStamp(now?:number, zone?:Timezone):string;
+export function dateKey(now?:number, zone?:Timezone):string;
+export function validDate(value:string):boolean;
+export function inCourse(plan:Plan,date:string):boolean;
+export function validatePlan(input:unknown):Omit<Plan,'id'|'active'>;
+export function validateGroup(input:unknown):Omit<Plan,'id'|'active'>[];
+export function recordId(planId:string,date:string,time:string):string;
+export function mark(state:{plans:Plan[];records:MedicationRecord[];timezone:Timezone},input:unknown,now?:number):unknown;
+export function markGroup(state:{plans:Plan[];records:MedicationRecord[];timezone:Timezone},input:unknown,now?:number):unknown;
+export function planSnapshot(plan:Plan):Plan;
+export function prepareSlotMutation(plans:Plan[],input:unknown,action:string):{plans:Plan[];changedPlanIds:string[];hasChanges:boolean};
+export function nextDose(plans:Plan[],now?:number,zone?:Timezone):{planIds:string[];time:string;date:string;dueAt:number;name:string;dose:string}|null;

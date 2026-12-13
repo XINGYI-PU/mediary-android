@@ -1,0 +1,1078 @@
+{
+  "系统未允许通知，请在系统设置中允许通知。": {
+    "en": "Notifications are not allowed. Enable them in system settings.",
+    "ko": "알림 권한이 없어요. 시스템 설정에서 알림을 허용하세요."
+  },
+  "尚未允许精确提醒，定时提醒已暂停。请开启“闹钟和提醒”权限后返回 App。": {
+    "en": "Scheduled reminders are paused. Allow Alarms & reminders in system settings, then return to the app.",
+    "ko": "정확한 알람 권한이 없어 예약 알림이 일시 중지되었어요. 시스템 설정에서 알람 및 리마인더를 허용한 후 앱으로 돌아오세요."
+  },
+  "当前安装包不支持精确提醒权限检查，请更新安装包。": {
+    "en": "This app build cannot check exact alarm permission. Please update the app.",
+    "ko": "현재 앱 버전은 정확한 알람 권한을 확인할 수 없어요. 앱을 업데이트하세요."
+  },
+  "无法打开提醒权限设置，请在系统设置中手动开启。": {
+    "en": "Unable to open reminder permissions. Enable them manually in system settings.",
+    "ko": "알림 권한 설정을 열 수 없어요. 시스템 설정에서 직접 허용하세요."
+  },
+  "设置精确提醒权限": {
+    "en": "Set exact alarm permission",
+    "ko": "정확한 알람 권한 설정"
+  },
+  "测试通知仅验证即时显示，不能验证定时送达。": {
+    "en": "The test only checks immediate display, not scheduled delivery.",
+    "ko": "테스트는 즉시 표시만 확인하며 예약 알림 전송을 확인하지 않아요."
+  },
+  "编辑计划": {
+    "en": "Edit plan",
+    "ko": "계획 수정"
+  },
+  "家人共享仅对已登录的注册用户开放。": {
+    "en": "Family sharing is only available to signed-in registered users.",
+    "ko": "가족 공유는 로그인한 가입 회원만 이용할 수 있어요."
+  },
+  "家人共享功能准备中": {
+    "en": "Family sharing is coming soon",
+    "ko": "가족 공유 기능을 준비 중이에요"
+  },
+  "后续可邀请家人，在本人确认后只读查看当日用药情况。": {
+    "en": "You will be able to invite family members to view today's medication status with your approval, without editing it.",
+    "ko": "추후 가족을 초대하여 본인 승인 후 오늘의 복약 현황을 읽기 전용으로 공유할 수 있어요."
+  },
+  "当前尚未开放邀请和共享，不会向其他账号分享你的用药数据。": {
+    "en": "Invitations and sharing are not available yet. Your medication data is not shared with other accounts.",
+    "ko": "초대와 공유는 아직 제공되지 않으며 다른 계정에 복약 데이터를 공유하지 않아요."
+  },
+  "返回我的": {
+    "en": "Back to profile",
+    "ko": "내 페이지로 돌아가기"
+  },
+  "处方识别服务、家人共享服务和旧微信数据迁移尚未接入。": {
+    "en": "Prescription recognition, family sharing services and migration of existing WeChat data are not connected yet.",
+    "ko": "처방전 인식 서비스, 가족 공유 서비스 및 기존 위챗 데이터 이전은 아직 연결되지 않았어요."
+  },
+  "选择图片 → 核对文字 → 确认计划": {
+    "en": "Choose image → Review text → Confirm plans",
+    "ko": "이미지 선택 → 텍스트 검토 → 계획 확인"
+  },
+  "第1步：选择处方图片": {
+    "en": "Step 1: Choose a prescription image",
+    "ko": "1단계: 처방전 이미지 선택"
+  },
+  "请使用清晰、完整的处方图片，先遮挡姓名、证件号等无关个人信息。": {
+    "en": "Use a clear, complete prescription image. Cover unrelated personal details such as names and ID numbers first.",
+    "ko": "선명한 처방전 이미지를 사용하세요. 이름과 신분증 번호 등 불필요한 개인정보는 먼저 가려 주세요."
+  },
+  "从相册选择": {
+    "en": "Choose from photos",
+    "ko": "사진에서 선택"
+  },
+  "拍摄处方": {
+    "en": "Photograph prescription",
+    "ko": "처방전 촬영"
+  },
+  "正在打开图片选择器": {
+    "en": "Opening image picker",
+    "ko": "이미지 선택기를 여는 중"
+  },
+  "拍摄处方需要相机权限，也可以从相册选择。": {
+    "en": "Camera permission is needed to take a photo. You can also choose from your photos.",
+    "ko": "촬영하려면 카메라 권한이 필요해요. 사진에서 선택할 수도 있어요."
+  },
+  "无法读取这张图片，请重新选择。": {
+    "en": "Unable to read this image. Please choose another.",
+    "ko": "이미지를 읽을 수 없어요. 다시 선택하세요."
+  },
+  "无法打开相机或相册，请检查权限后重试。": {
+    "en": "Unable to open the camera or photos. Check permissions and try again.",
+    "ko": "카메라 또는 사진을 열 수 없어요. 권한을 확인하고 다시 시도하세요."
+  },
+  "无法打开系统设置，请手动开启相机权限。": {
+    "en": "Unable to open settings. Please enable camera permission manually.",
+    "ko": "설정을 열 수 없어요. 카메라 권한을 직접 허용하세요."
+  },
+  "图片预览": {
+    "en": "Image preview",
+    "ko": "이미지 미리보기"
+  },
+  "处方图片预览": {
+    "en": "Prescription image preview",
+    "ko": "처방전 이미지 미리보기"
+  },
+  "请确认药名、剂量和用法清晰可见。": {
+    "en": "Check that medicine names, doses and directions are readable.",
+    "ko": "약 이름, 용량 및 용법이 잘 보이는지 확인하세요."
+  },
+  "移除图片": {
+    "en": "Remove image",
+    "ko": "이미지 제거"
+  },
+  "文字识别尚未开放": {
+    "en": "Text recognition is not available yet",
+    "ko": "텍스트 인식은 아직 사용할 수 없어요"
+  },
+  "目前支持选择和预览图片，图片不会上传。接入识别服务后，可继续核对文字和确认用药计划。": {
+    "en": "You can currently select and preview an image without uploading it. Text review and plan confirmation will be available once recognition is connected.",
+    "ko": "현재는 업로드 없이 이미지를 선택하고 미리 볼 수 있어요. 인식 서비스 연결 후 텍스트 검토와 복약 계획 확인이 가능해요."
+  },
+  "返回计划": {
+    "en": "Back to plans",
+    "ko": "계획으로 돌아가기"
+  },
+  "正在加载": {
+    "en": "Loading",
+    "ko": "불러오는 중"
+  },
+  "本机数据读取失败，请重试": {
+    "en": "Unable to read local data. Please retry.",
+    "ko": "기기 데이터를 읽지 못했어요. 다시 시도하세요."
+  },
+  "保存结果未确认，请重试": {
+    "en": "Save result is unconfirmed. Retry the same submission.",
+    "ko": "저장 결과를 확인하지 못했어요. 다시 시도하세요."
+  },
+  "请先阅读并同意数据说明": {
+    "en": "Please read and accept the data notice first.",
+    "ko": "먼저 데이터 안내를 읽고 동의하세요."
+  },
+  "本机数据": {
+    "en": "Device data",
+    "ko": "기기 데이터"
+  },
+  "今日": {
+    "en": "Today",
+    "ko": "오늘"
+  },
+  "计划": {
+    "en": "Plans",
+    "ko": "계획"
+  },
+  "记录": {
+    "en": "Records",
+    "ko": "기록"
+  },
+  "我的": {
+    "en": "Me",
+    "ko": "내 정보"
+  },
+  "每天，照顾好自己": {
+    "en": "Take care of yourself every day",
+    "ko": "매일 나를 돌봐요"
+  },
+  "按时间安排用药": {
+    "en": "Organize medication by time",
+    "ko": "시간별로 복약을 관리해요"
+  },
+  "保存每一次真实记录": {
+    "en": "Keep a record of each dose",
+    "ko": "매번 실제 복약을 기록해요"
+  },
+  "管理语言、提醒与数据": {
+    "en": "Manage language, reminders and data",
+    "ko": "언어, 알림과 데이터를 관리해요"
+  },
+  "同意并开始": {
+    "en": "Accept and start",
+    "ko": "동의하고 시작"
+  },
+  "隐私与数据说明": {
+    "en": "Privacy and data notice",
+    "ko": "개인정보 및 데이터 안내"
+  },
+  "数据只保存在当前设备，清理应用或浏览器数据会删除记录。": {
+    "en": "Data stays on this device. Clearing app or browser data removes records.",
+    "ko": "데이터는 현재 기기에만 저장돼요. 앱 또는 브라우저 데이터를 지우면 기록도 삭제돼요."
+  },
+  "小程序数据不会自动同步到本机。": {
+    "en": "Mini-program data is not automatically synced here.",
+    "ko": "미니프로그램 데이터는 자동으로 동기화되지 않아요."
+  },
+  "同意前不会保存用药计划。": {
+    "en": "Medication plans are saved only after you accept.",
+    "ko": "동의한 후에만 복약 계획을 저장해요."
+  },
+  "提醒通知可能显示药名和剂量。请按处方与实际服药情况记录。": {
+    "en": "Notifications may show medicine names and doses. Record only what your prescription and actual intake support.",
+    "ko": "알림에 약 이름과 용량이 표시될 수 있어요. 처방과 실제 복약 상황에 맞게 기록하세요."
+  },
+  "开始使用 Mediary": {
+    "en": "Start using Mediary",
+    "ko": "Mediary 시작하기"
+  },
+  "今日尚无用药安排": {
+    "en": "No medication scheduled today",
+    "ko": "오늘 복약 일정이 없어요"
+  },
+  "添加计划": {
+    "en": "Add plan",
+    "ko": "계획 추가"
+  },
+  "已服药": {
+    "en": "Taken",
+    "ko": "복용 완료"
+  },
+  "跳过": {
+    "en": "Skip",
+    "ko": "건너뛰기"
+  },
+  "确认本时段待记录药品均已服药？": {
+    "en": "Have you taken all unrecorded medicines in this time slot?",
+    "ko": "이 시간대의 미기록 약을 모두 복용했나요?"
+  },
+  "确认跳过本时段全部待记录药品？": {
+    "en": "Skip all unrecorded medicines in this time slot?",
+    "ko": "이 시간대의 미기록 약을 모두 건너뛸까요?"
+  },
+  "请按实际情况确认。已记录药品保持原状态，其他时间不受影响。": {
+    "en": "Confirm actual intake. Existing records and other times are preserved.",
+    "ko": "실제 상황을 확인하세요. 기존 기록과 다른 시간대는 유지돼요."
+  },
+  "未记录": {
+    "en": "Unrecorded",
+    "ko": "미기록"
+  },
+  "全部已记录": {
+    "en": "All recorded",
+    "ko": "모두 기록됨"
+  },
+  "尚未开始": {
+    "en": "Not started",
+    "ko": "아직 시작 전"
+  },
+  "疗程结束": {
+    "en": "Course ended",
+    "ko": "복약 기간 종료"
+  },
+  "已暂停": {
+    "en": "Paused",
+    "ko": "일시 중지"
+  },
+  "待记录": {
+    "en": "Pending",
+    "ko": "기록 대기"
+  },
+  "已服用": {
+    "en": "Taken",
+    "ko": "복용 완료"
+  },
+  "已跳过": {
+    "en": "Skipped",
+    "ko": "건너뜀"
+  },
+  "编辑时段": {
+    "en": "Edit time slot",
+    "ko": "시간대 수정"
+  },
+  "删除时段": {
+    "en": "Delete time slot",
+    "ko": "시간대 삭제"
+  },
+  "暂停该药": {
+    "en": "Pause medicine",
+    "ko": "이 약 일시 중지"
+  },
+  "恢复该药": {
+    "en": "Resume medicine",
+    "ko": "이 약 재개"
+  },
+  "修改本药计划": {
+    "en": "Edit medicine plan",
+    "ko": "이 약 계획 수정"
+  },
+  "删除本药": {
+    "en": "Delete medicine",
+    "ko": "이 약 삭제"
+  },
+  "确认修改此药的启用状态？": {
+    "en": "Change this medicine’s active status?",
+    "ko": "이 약의 사용 상태를 변경할까요?"
+  },
+  "该药所有时间都会同步改变。": {
+    "en": "This affects every time for this medicine.",
+    "ko": "이 약의 모든 시간대에 적용돼요."
+  },
+  "移除本时段安排？": {
+    "en": "Remove this time slot?",
+    "ko": "이 시간대 일정을 삭제할까요?"
+  },
+  "只移除以上药品在本时段的安排，其他时间与历史保留。": {
+    "en": "Only these medicines at this time are removed. Other times and history are kept.",
+    "ko": "위 약의 해당 시간대만 삭제해요. 다른 시간대와 기록은 유지돼요."
+  },
+  "删除这项用药计划？": {
+    "en": "Delete this medication plan?",
+    "ko": "이 복약 계획을 삭제할까요?"
+  },
+  "历史记录会保留。": {
+    "en": "History will be kept.",
+    "ko": "기록은 유지돼요."
+  },
+  "暂停及已结束": {
+    "en": "Paused and ended",
+    "ko": "일시 중지 및 종료"
+  },
+  "还没有用药计划": {
+    "en": "No medication plans yet",
+    "ko": "아직 복약 계획이 없어요"
+  },
+  "还没有服药记录": {
+    "en": "No intake records yet",
+    "ko": "아직 복약 기록이 없어요"
+  },
+  "最近90天，最多1500条记录。": {
+    "en": "Last 90 days, up to 1,500 records.",
+    "ko": "최근 90일, 최대 1,500개 기록을 보관해요."
+  },
+  "实际记录时间": {
+    "en": "Recorded at",
+    "ko": "실제 기록 시간"
+  },
+  "已服用 / 今日计划": {
+    "en": "Taken / scheduled today",
+    "ko": "복용 완료 / 오늘 일정"
+  },
+  "添加时段计划": {
+    "en": "Add a time slot",
+    "ko": "시간대 계획 추가"
+  },
+  "修改时段计划": {
+    "en": "Edit a time slot",
+    "ko": "시간대 계획 수정"
+  },
+  "修改药品计划": {
+    "en": "Edit a medicine plan",
+    "ko": "약 계획 수정"
+  },
+  "药品名称": {
+    "en": "Medicine name",
+    "ko": "약 이름"
+  },
+  "剂量": {
+    "en": "Dose",
+    "ko": "용량"
+  },
+  "提醒时间": {
+    "en": "Reminder time",
+    "ko": "알림 시간"
+  },
+  "添加一种药品": {
+    "en": "Add another medicine",
+    "ko": "약 추가"
+  },
+  "移除此药": {
+    "en": "Remove medicine",
+    "ko": "이 약 제거"
+  },
+  "开始日期": {
+    "en": "Start date",
+    "ko": "시작일"
+  },
+  "结束日期": {
+    "en": "End date",
+    "ko": "종료일"
+  },
+  "用药备注": {
+    "en": "Medication note",
+    "ko": "복약 메모"
+  },
+  "可选": {
+    "en": "Optional",
+    "ko": "선택 사항"
+  },
+  "请选择时间": {
+    "en": "Choose a time",
+    "ko": "시간 선택"
+  },
+  "请选择日期": {
+    "en": "Choose a date",
+    "ko": "날짜 선택"
+  },
+  "清除": {
+    "en": "Clear",
+    "ko": "지우기"
+  },
+  "返回": {
+    "en": "Back",
+    "ko": "뒤로"
+  },
+  "保存": {
+    "en": "Save",
+    "ko": "저장"
+  },
+  "保存中": {
+    "en": "Saving",
+    "ko": "저장 중"
+  },
+  "重试保存": {
+    "en": "Retry save",
+    "ko": "저장 재시도"
+  },
+  "添加时间": {
+    "en": "Add time",
+    "ko": "시간 추가"
+  },
+  "移除时间": {
+    "en": "Remove time",
+    "ko": "시간 제거"
+  },
+  "药品": {
+    "en": "Medicine",
+    "ko": "약"
+  },
+  "共用疗程与备注": {
+    "en": "Shared course and note",
+    "ko": "공통 복약 기간 및 메모"
+  },
+  "本次保存应用于以上药品。": {
+    "en": "Applies to all medicines above in this save.",
+    "ko": "이번 저장 시 위 약에 공통 적용돼요."
+  },
+  "原值不同，未修改时各药保留原值。": {
+    "en": "Existing values differ. Untouched fields keep each medicine’s original value.",
+    "ko": "기존 값이 달라요. 수정하지 않은 항목은 각 약의 원래 값을 유지해요."
+  },
+  "药名、剂量、疗程与备注的修改会影响此药的其他时间，历史不变。": {
+    "en": "Changes to name, dose, course or note affect this medicine’s other times. History stays unchanged.",
+    "ko": "약 이름, 용량, 기간과 메모는 이 약의 다른 시간대에도 적용되며 기록은 유지돼요."
+  },
+  "用药提醒": {
+    "en": "Medication reminders",
+    "ko": "복약 알림"
+  },
+  "开启提醒": {
+    "en": "Enable reminders",
+    "ko": "알림 켜기"
+  },
+  "停止提醒": {
+    "en": "Stop reminders",
+    "ko": "알림 끄기"
+  },
+  "重新安排提醒": {
+    "en": "Refresh reminders",
+    "ko": "알림 다시 설정"
+  },
+  "浏览器预览不发送系统提醒。请在 Android App 中开启。": {
+    "en": "Browser previews do not send system reminders. Enable them in the Android app.",
+    "ko": "브라우저 미리보기에서는 시스템 알림을 보내지 않아요. Android 앱에서 켜세요."
+  },
+  "提醒已停止": {
+    "en": "Reminders stopped",
+    "ko": "알림 중지됨"
+  },
+  "正在更新提醒": {
+    "en": "Updating reminders",
+    "ko": "알림 업데이트 중"
+  },
+  "系统未允许通知，请检查通知与闹钟权限。": {
+    "en": "Notifications are not permitted. Check notification and alarm access.",
+    "ko": "시스템에서 알림을 허용하지 않았어요. 알림 및 알람 권한을 확인하세요."
+  },
+  "暂无未来七天内安排": {
+    "en": "No plans in the next seven days",
+    "ko": "향후 7일 이내 일정이 없어요"
+  },
+  "提醒更新失败，请重试": {
+    "en": "Could not update reminders. Please retry.",
+    "ko": "알림을 업데이트하지 못했어요. 다시 시도하세요."
+  },
+  "已安排至": {
+    "en": "Scheduled through",
+    "ko": "예약된 마지막 알림"
+  },
+  "每天打开 App 自动续排，最多预排64个时段。": {
+    "en": "Open the app daily to renew schedules. Up to 64 upcoming time slots are queued.",
+    "ko": "매일 앱을 열면 알림을 갱신해요. 최대 64개 시간대를 미리 예약해요."
+  },
+  "打开系统设置": {
+    "en": "Open system settings",
+    "ko": "시스템 설정 열기"
+  },
+  "发送测试通知": {
+    "en": "Send test notification",
+    "ko": "테스트 알림 보내기"
+  },
+  "测试通知已提交，请检查通知栏。": {
+    "en": "Test notification submitted. Check your notification tray.",
+    "ko": "테스트 알림을 요청했어요. 알림창을 확인하세요."
+  },
+  "通知测试失败，请重试": {
+    "en": "Test notification failed. Retry.",
+    "ko": "테스트 알림에 실패했어요. 다시 시도하세요."
+  },
+  "本机通知测试成功。这是一条测试消息。": {
+    "en": "Local notification test. This is a test message.",
+    "ko": "기기 알림 테스트 성공. 테스트 메시지예요."
+  },
+  "语言": {
+    "en": "Language",
+    "ko": "언어"
+  },
+  "跟随系统": {
+    "en": "Follow system",
+    "ko": "시스템 언어"
+  },
+  "删除全部用药数据": {
+    "en": "Delete all medication data",
+    "ko": "모든 복약 데이터 삭제"
+  },
+  "删除全部用药数据？": {
+    "en": "Delete all medication data?",
+    "ko": "모든 복약 데이터를 삭제할까요?"
+  },
+  "将删除本机计划和记录并停止后续提醒。无法撤销。": {
+    "en": "Deletes local plans and records and stops future reminders. This cannot be undone.",
+    "ko": "기기 계획과 기록을 삭제하고 이후 알림을 중지해요. 되돌릴 수 없어요."
+  },
+  "删除": {
+    "en": "Delete",
+    "ko": "삭제"
+  },
+  "确定": {
+    "en": "Confirm",
+    "ko": "확인"
+  },
+  "取消": {
+    "en": "Cancel",
+    "ko": "취소"
+  },
+  "重试": {
+    "en": "Retry",
+    "ko": "재시도"
+  },
+  "本机模式": {
+    "en": "On-device mode",
+    "ko": "기기 모드"
+  },
+  "账户与云端": {
+    "en": "Account and cloud",
+    "ko": "계정 및 클라우드"
+  },
+  "目前使用本机数据。账号同步、处方识别和家人共享将在云端登录服务接通后提供。": {
+    "en": "Data is stored on this device. Account sync, prescription recognition and family sharing require a connected sign-in service.",
+    "ko": "현재 기기에 데이터를 저장해요. 계정 동기화, 처방 인식과 가족 공유에는 로그인 서비스 연결이 필요해요."
+  },
+  "本机数据未上传到云端。清理应用或浏览器数据可能丢失记录。": {
+    "en": "Local data is not uploaded. Clearing app or browser data may erase records.",
+    "ko": "기기 데이터는 업로드하지 않아요. 앱 또는 브라우저 데이터를 지우면 기록이 삭제될 수 있어요."
+  },
+  "保存用药计划与记录，用你确认的时间安排提醒。": {
+    "en": "Keep plans and records; reminders follow times you confirm.",
+    "ko": "복약 계획과 기록을 저장하고 확인한 시간에 알림을 설정해요."
+  },
+  "记录与提醒仅帮助管理用药，不判断诊断、剂量或药物相互作用。": {
+    "en": "Records and reminders help organize medication. They do not determine diagnoses, doses or drug interactions.",
+    "ko": "기록과 알림은 복약 관리용이며 진단, 용량이나 약물 상호작용을 판단하지 않아요."
+  },
+  "加载更多记录": {
+    "ko": "기록 더 보기",
+    "en": "Load more records"
+  },
+  "正在恢复登录": {
+    "en": "Restoring sign-in",
+    "ko": "로그인 복원 중"
+  },
+  "切换访客模式": {
+    "en": "Switch to guest mode",
+    "ko": "게스트 모드로 전환"
+  },
+  "登录恢复失败，请重试或切换访客模式": {
+    "en": "Could not restore sign-in. Retry or switch to guest mode",
+    "ko": "로그인을 복원하지 못했어요. 다시 시도하거나 게스트 모드로 전환해 주세요"
+  },
+  "提醒清理失败，请重试": {
+    "en": "Could not clear reminders. Please retry",
+    "ko": "알림을 정리하지 못했어요. 다시 시도해 주세요"
+  },
+  "用户模式": {
+    "en": "User mode",
+    "ko": "사용자 모드"
+  },
+  "访客模式（非用户模式）": {
+    "en": "Guest mode",
+    "ko": "게스트 모드"
+  },
+  "用户模式 · 云端数据": {
+    "en": "User mode · Cloud data",
+    "ko": "사용자 모드 · 클라우드 데이터"
+  },
+  "访客模式 · 本地数据": {
+    "en": "Guest mode · Local data",
+    "ko": "게스트 모드 · 로컬 데이터"
+  },
+  "用户模式的数据保存在账号云端，需要联网才能读取和保存。": {
+    "en": "User data is stored in your account's cloud. Reading and saving require an internet connection.",
+    "ko": "사용자 데이터는 계정의 클라우드에 저장돼요. 읽기와 저장에는 인터넷 연결이 필요해요."
+  },
+  "访客数据与账号云端数据独立保存，切换模式不会自动上传或合并。": {
+    "en": "Guest and account cloud data are separate. Switching modes does not upload or merge guest data.",
+    "ko": "게스트 데이터와 계정 클라우드 데이터는 별도로 저장돼요. 모드를 변경해도 자동 업로드하거나 합치지 않아요."
+  },
+  "管理账号与模式": {
+    "en": "Manage account and mode",
+    "ko": "계정 및 모드 관리"
+  },
+  "登录用户模式": {
+    "en": "Sign in to user mode",
+    "ko": "사용자 모드 로그인"
+  },
+  "账号与使用模式": {
+    "en": "Account and mode",
+    "ko": "계정 및 사용 모드"
+  },
+  "选择数据保存方式": {
+    "en": "Choose where your data is stored",
+    "ko": "데이터 저장 방식 선택"
+  },
+  "无需注册即可使用，数据保存在本机。": {
+    "en": "Use without an account. Data stays on this device.",
+    "ko": "가입 없이 사용할 수 있어요. 데이터는 이 기기에 저장돼요."
+  },
+  "继续使用访客模式": {
+    "en": "Continue in guest mode",
+    "ko": "게스트 모드 계속 사용"
+  },
+  "注册用户账号": {
+    "en": "Create an account",
+    "ko": "계정 만들기"
+  },
+  "邮箱": {
+    "en": "Email",
+    "ko": "이메일"
+  },
+  "密码": {
+    "en": "Password",
+    "ko": "비밀번호"
+  },
+  "登录": {
+    "en": "Sign in",
+    "ko": "로그인"
+  },
+  "正在处理": {
+    "en": "Processing",
+    "ko": "처리 중"
+  },
+  "注册并发送验证邮件": {
+    "en": "Register and send verification email",
+    "ko": "가입 및 인증 이메일 보내기"
+  },
+  "已有账号，去登录": {
+    "en": "Have an account? Sign in",
+    "ko": "계정이 있으면 로그인"
+  },
+  "没有账号，去注册": {
+    "en": "Create a new account",
+    "ko": "새 계정 만들기"
+  },
+  "请输入有效邮箱和密码": {
+    "en": "Enter a valid email and password",
+    "ko": "올바른 이메일과 비밀번호를 입력해 주세요"
+  },
+  "注册密码至少需要12个字符": {
+    "en": "Registration requires a password of at least 12 characters",
+    "ko": "가입 비밀번호는 12자 이상이어야 해요"
+  },
+  "登录后使用账号的云端计划和记录，可在其他设备登录同一账号读取。": {
+    "en": "Sign in to use your cloud plans and records. Access them on other devices with the same account.",
+    "ko": "로그인하면 계정의 클라우드 계획과 기록을 사용해요. 다른 기기에서도 같은 계정으로 확인할 수 있어요."
+  },
+  "用户模式：邮箱用于登录，用药计划和记录保存在账号云端；保存需要联网。": {
+    "en": "User mode: email is used for sign-in; medication plans and records are stored in your account's cloud. Saving requires internet access.",
+    "ko": "사용자 모드: 이메일로 로그인하고 복약 계획과 기록은 계정 클라우드에 저장돼요. 저장에는 인터넷이 필요해요."
+  },
+  "访客模式：数据只保存在当前设备，清理应用或浏览器数据会删除记录。": {
+    "en": "Guest mode: data stays on this device. Clearing app or browser data removes these records.",
+    "ko": "게스트 모드: 데이터는 이 기기에만 저장돼요. 앱이나 브라우저 데이터를 지우면 기록이 삭제돼요."
+  },
+  "退出登录会清除当前账号的界面数据并停止本机提醒，云端记录保留。": {
+    "en": "Signing out clears this account's screen data and stops reminders on this device. Cloud records remain.",
+    "ko": "로그아웃하면 계정의 화면 데이터가 지워지고 이 기기의 알림이 중지돼요. 클라우드 기록은 유지돼요."
+  },
+  "退出并切换访客模式": {
+    "en": "Sign out and switch to guest mode",
+    "ko": "로그아웃 후 게스트 모드로 전환"
+  },
+  "切换访客模式？": {
+    "en": "Switch to guest mode?",
+    "ko": "게스트 모드로 전환할까요?"
+  },
+  "退出并切换": {
+    "en": "Sign out and switch",
+    "ko": "로그아웃 및 전환"
+  },
+  "退出失败，请重试": {
+    "en": "Sign-out failed. Please retry",
+    "ko": "로그아웃에 실패했어요. 다시 시도해 주세요"
+  },
+  "刷新云端数据": {
+    "en": "Refresh cloud data",
+    "ko": "클라우드 데이터 새로고침"
+  },
+  "注册失败，请检查网络、邮箱和密码后重试": {
+    "en": "Registration failed. Check your connection, email and password, then retry",
+    "ko": "가입에 실패했어요. 네트워크, 이메일, 비밀번호를 확인하고 다시 시도해 주세요"
+  },
+  "登录失败，请检查邮箱、密码、邮箱验证状态和网络": {
+    "en": "Sign-in failed. Check your email, password, email verification and connection",
+    "ko": "로그인에 실패했어요. 이메일, 비밀번호, 이메일 인증 및 네트워크를 확인해 주세요"
+  },
+  "请打开验证邮件完成邮箱验证，再登录用户模式。": {
+    "en": "Open the verification email to confirm your address, then sign in.",
+    "ko": "인증 이메일을 열어 인증을 완료한 후 로그인해 주세요."
+  },
+  "账号服务连接失败，请检查网络后重试": {
+    "en": "Could not connect to the account service. Check your connection and retry",
+    "ko": "계정 서비스에 연결하지 못했어요. 네트워크를 확인하고 다시 시도해 주세요"
+  },
+  "云端尚未配置，当前可使用访客模式": {
+    "en": "Cloud access is not configured yet. Guest mode is available",
+    "ko": "클라우드가 아직 설정되지 않았어요. 게스트 모드를 사용할 수 있어요"
+  },
+  "云端配置无效，请联系应用维护者": {
+    "en": "Invalid cloud configuration. Contact the app maintainer",
+    "ko": "클라우드 설정이 올바르지 않아요. 앱 관리자에게 문의해 주세요"
+  },
+  "云端连接必须使用 HTTPS": {
+    "en": "Cloud connections must use HTTPS",
+    "ko": "클라우드 연결에는 HTTPS가 필요해요"
+  },
+  "只能配置客户端公开密钥，不能使用服务端密钥": {
+    "en": "Only a public client key may be configured; server keys are not permitted",
+    "ko": "클라이언트 공개 키만 설정할 수 있어요. 서버 키는 사용할 수 없어요"
+  },
+  "云端数据读取失败，请检查网络与云端配置": {
+    "en": "Cloud data could not be loaded. Check the connection and cloud configuration",
+    "ko": "클라우드 데이터를 불러오지 못했어요. 네트워크와 클라우드 설정을 확인해 주세요"
+  },
+  "云端保存结果未确认，请重试": {
+    "en": "Cloud save is unconfirmed. Retry the same save",
+    "ko": "클라우드 저장 결과를 확인하지 못했어요. 같은 저장을 다시 시도해 주세요"
+  },
+  "请先重试未确认的云端保存": {
+    "en": "Retry the unconfirmed cloud save first",
+    "ko": "먼저 확인되지 않은 클라우드 저장을 다시 시도해 주세요"
+  },
+  "云端数据已变化，请刷新后重试": {
+    "en": "Cloud data changed. Refresh and retry",
+    "ko": "클라우드 데이터가 변경됐어요. 새로고침 후 다시 시도해 주세요"
+  },
+  "登录已失效，请重新登录": {
+    "en": "Your session ended. Please sign in again",
+    "ko": "로그인 세션이 종료됐어요. 다시 로그인해 주세요"
+  },
+  "将删除当前账号的云端计划和记录并停止本机提醒。访客数据保留。无法撤销。": {
+    "en": "This deletes this account's cloud plans and records and stops device reminders. Guest data remains. This cannot be undone.",
+    "ko": "이 계정의 클라우드 계획과 기록이 삭제되고 기기 알림이 중지돼요. 게스트 데이터는 유지돼요. 취소할 수 없어요."
+  },
+  "处方识别、家人共享和旧微信数据迁移尚未接入。": {
+    "en": "Prescription recognition, family sharing and old WeChat data migration are not connected yet.",
+    "ko": "처방전 인식, 가족 공유 및 기존 위챗 데이터 이전은 아직 연결되지 않았어요."
+  },
+  "邮箱验证": {
+    "en": "Email verification",
+    "ko": "이메일 인증"
+  },
+  "正在验证邮箱": {
+    "en": "Verifying email",
+    "ko": "이메일 인증 중"
+  },
+  "返回账号页面": {
+    "en": "Back to account",
+    "ko": "계정 화면으로 돌아가기"
+  },
+  "验证链接无效或已过期，请重新登录或重新注册": {
+    "en": "The verification link is invalid or expired. Sign in or register again",
+    "ko": "인증 링크가 올바르지 않거나 만료됐어요. 다시 로그인하거나 가입해 주세요"
+  },
+  "重新发送验证邮件": {
+    "en": "Resend verification email",
+    "ko": "인증 메일 다시 보내기"
+  },
+  "找回密码": {
+    "en": "Forgot password",
+    "ko": "비밀번호 찾기"
+  },
+  "请先填写有效邮箱": {
+    "en": "Enter a valid email first.",
+    "ko": "먼저 올바른 이메일을 입력하세요."
+  },
+  "请等待60秒后再次发送邮件": {
+    "en": "Wait 60 seconds before sending again.",
+    "ko": "60초 후 다시 보내세요."
+  },
+  "如果该邮箱需要验证，验证邮件将发送到邮箱。请检查垃圾邮件，并在发起操作的设备中打开。": {
+    "en": "If this address needs verification, an email will arrive. Check spam and open it on this device.",
+    "ko": "인증이 필요한 주소라면 메일이 전송돼요. 스팸함을 확인하고 요청한 기기에서 여세요."
+  },
+  "如果该邮箱已注册，密码重置邮件将发送到邮箱。请检查垃圾邮件，并在发起操作的设备中打开。": {
+    "en": "If this email is registered, a password reset email will arrive. Check spam and open it on this device.",
+    "ko": "가입된 주소라면 비밀번호 재설정 메일이 전송돼요. 스팸함을 확인하고 요청한 기기에서 여세요."
+  },
+  "邮件发送失败，请稍后重试；若持续失败，请检查邮件服务配置": {
+    "en": "Email delivery failed. Try later; check the mail service configuration if it persists.",
+    "ko": "메일 전송에 실패했어요. 잠시 후 재시도하고 계속 실패하면 메일 서비스 설정을 확인하세요."
+  },
+  "修改邮箱": {
+    "en": "Change email",
+    "ko": "이메일 변경"
+  },
+  "新邮箱": {
+    "en": "New email",
+    "ko": "새 이메일"
+  },
+  "新旧邮箱均需确认，请确保两个邮箱都能接收邮件。": {
+    "en": "Both email addresses must be confirmed. Make sure you can access both inboxes.",
+    "ko": "이전 주소와 새 주소 모두 인증해야 해요. 두 메일함에 접근할 수 있는지 확인하세요."
+  },
+  "发送邮箱变更确认": {
+    "en": "Send email change confirmations",
+    "ko": "이메일 변경 인증 보내기"
+  },
+  "请输入与当前邮箱不同的有效邮箱": {
+    "en": "Enter a valid address different from your current email.",
+    "ko": "현재 주소와 다른 올바른 이메일을 입력하세요."
+  },
+  "修改邮箱申请已提交，请分别打开旧邮箱和新邮箱中的确认邮件。完成确认前仍使用原邮箱登录。": {
+    "en": "Request submitted. Confirm the emails in both inboxes. Use your old email until both are confirmed.",
+    "ko": "변경을 요청했어요. 이전 메일함과 새 메일함에서 모두 인증하세요. 완료 전에는 이전 이메일로 로그인하세요."
+  },
+  "修改邮箱失败，请检查网络、邮箱或稍后重试": {
+    "en": "Email change failed. Check the address and connection or try later.",
+    "ko": "이메일 변경에 실패했어요. 주소와 연결을 확인하거나 나중에 재시도하세요."
+  },
+  "注销账号": {
+    "en": "Delete account",
+    "ko": "계정 삭제"
+  },
+  "永久注销账号": {
+    "en": "Permanently delete account",
+    "ko": "계정 영구 삭제"
+  },
+  "当前密码": {
+    "en": "Current password",
+    "ko": "현재 비밀번호"
+  },
+  "永久注销账号？": {
+    "en": "Permanently delete your account?",
+    "ko": "계정을 영구 삭제할까요?"
+  },
+  "永久注销": {
+    "en": "Delete permanently",
+    "ko": "영구 삭제"
+  },
+  "将永久删除账号及其云端用药计划和记录，无法撤销。本机访客数据保留。": {
+    "en": "This permanently deletes your account and cloud medication plans and records. It cannot be undone. Local guest data is kept.",
+    "ko": "계정과 클라우드 복약 계획 및 기록이 영구 삭제되며 되돌릴 수 없어요. 이 기기의 게스트 데이터는 유지돼요."
+  },
+  "注销账号前请输入当前密码": {
+    "en": "Enter your current password before deleting the account.",
+    "ko": "계정을 삭제하려면 현재 비밀번호를 입력하세요."
+  },
+  "重试完成退出": {
+    "en": "Retry sign-out cleanup",
+    "ko": "로그아웃 마무리 재시도"
+  },
+  "账号已注销，但本机退出或提醒清理失败，请点击重试完成退出": {
+    "en": "Account deleted, but local sign-out or reminder cleanup failed. Retry to finish.",
+    "ko": "계정은 삭제됐지만 로그아웃 또는 알림 정리에 실패했어요. 재시도해 마무리하세요."
+  },
+  "注销服务尚未就绪，请稍后重试": {
+    "en": "Account deletion service is not ready. Try later.",
+    "ko": "계정 삭제 서비스가 아직 준비되지 않았어요. 나중에 재시도하세요."
+  },
+  "身份验证失败，请检查当前密码或重新登录": {
+    "en": "Verification failed. Check your current password or sign in again.",
+    "ko": "인증에 실패했어요. 현재 비밀번호를 확인하거나 다시 로그인하세요."
+  },
+  "操作过于频繁，请稍后重试": {
+    "en": "Too many attempts. Try later.",
+    "ko": "요청이 너무 많아요. 잠시 후 재시도하세요."
+  },
+  "注销结果未确认，请检查网络后重新登录确认账号状态": {
+    "en": "Deletion could not be confirmed. Check your connection and sign in again to check account status.",
+    "ko": "삭제 결과를 확인할 수 없어요. 연결을 확인하고 다시 로그인해 계정 상태를 확인하세요."
+  },
+  "设置新密码": {
+    "en": "Set a new password",
+    "ko": "새 비밀번호 설정"
+  },
+  "新密码": {
+    "en": "New password",
+    "ko": "새 비밀번호"
+  },
+  "再次输入新密码": {
+    "en": "Confirm new password",
+    "ko": "새 비밀번호 확인"
+  },
+  "保存新密码": {
+    "en": "Save new password",
+    "ko": "새 비밀번호 저장"
+  },
+  "新密码至少需要12个字符": {
+    "en": "Use at least 12 characters for your new password.",
+    "ko": "새 비밀번호는 12자 이상이어야 해요."
+  },
+  "两次输入的密码不一致": {
+    "en": "The passwords do not match.",
+    "ko": "비밀번호가 일치하지 않아요."
+  },
+  "密码修改成功，下次登录请使用新密码。": {
+    "en": "Password updated. Use the new password next time you sign in.",
+    "ko": "비밀번호를 변경했어요. 다음 로그인 시 새 비밀번호를 사용하세요."
+  },
+  "密码修改失败，请重新申请重置邮件或稍后重试": {
+    "en": "Password update failed. Request a new reset email or try later.",
+    "ko": "비밀번호 변경에 실패했어요. 재설정 메일을 다시 요청하거나 나중에 재시도하세요."
+  },
+  "请先打开密码重置邮件中的链接": {
+    "en": "Open the link in your password reset email first.",
+    "ko": "먼저 비밀번호 재설정 메일의 링크를 여세요."
+  },
+  "链接无法完成验证：可能已过期、已使用或不是在发起操作的设备中打开。请返回账号页重新发送；邮箱变更请确认新旧两封邮件。": {
+    "en": "Unable to verify the link. It may be expired, used, or opened on another device. Request another email from Account; email changes require both inbox confirmations.",
+    "ko": "링크를 인증할 수 없어요. 만료됐거나 사용됐거나 다른 기기에서 열었을 수 있어요. 계정 페이지에서 다시 요청하세요. 이메일 변경은 두 메일함에서 모두 인증해야 해요."
+  },
+  "切换账号": {
+    "en": "Switch account",
+    "ko": "계정 전환"
+  },
+  "当前使用": {
+    "en": "Currently using",
+    "ko": "현재 사용 중"
+  },
+  "当前账号": {
+    "en": "Current account",
+    "ko": "현재 계정"
+  },
+  "登录其他账号": {
+    "en": "Sign in to another account",
+    "ko": "다른 계정으로 로그인"
+  },
+  "登录其他账号？": {
+    "en": "Sign in to another account?",
+    "ko": "다른 계정으로 로그인할까요?"
+  },
+  "登录或注册": {
+    "en": "Log in or sign up",
+    "ko": "로그인 또는 가입"
+  },
+  "登录账号": {
+    "en": "Log in",
+    "ko": "로그인"
+  },
+  "注册账号": {
+    "en": "Sign up",
+    "ko": "회원가입"
+  },
+  "使用访客模式": {
+    "en": "Use guest mode",
+    "ko": "게스트 모드 사용"
+  },
+  "访客模式": {
+    "en": "Guest mode",
+    "ko": "게스트 모드"
+  },
+  "访客": {
+    "en": "Guest",
+    "ko": "게스트"
+  },
+  "云端保存": {
+    "en": "Saved in the cloud",
+    "ko": "클라우드에 저장"
+  },
+  "仅保存在本机": {
+    "en": "Saved on this device only",
+    "ko": "이 기기에만 저장"
+  },
+  "关闭": {
+    "en": "Close",
+    "ko": "닫기"
+  },
+  "继续": {
+    "en": "Continue",
+    "ko": "계속"
+  },
+  "账号与安全": {
+    "en": "Account and security",
+    "ko": "계정 및 보안"
+  },
+  "邮箱与账号管理": {
+    "en": "Manage account",
+    "ko": "계정 관리"
+  },
+  "登录后管理": {
+    "en": "Log in to manage",
+    "ko": "로그인 후 관리"
+  },
+  "登录后可在其他设备查看计划": {
+    "en": "Access your plans across devices",
+    "ko": "여러 기기에서 계획을 확인하세요"
+  },
+  "云端账号": {
+    "en": "Cloud account",
+    "ko": "클라우드 계정"
+  },
+  "访客 · 本机保存": {
+    "en": "Guest · On this device",
+    "ko": "게스트 · 기기에 저장"
+  },
+  "管理你的账号与用药生活": {
+    "en": "Your account and medication preferences",
+    "ko": "계정과 복약 설정을 관리하세요"
+  },
+  "无需登录，也可以记录用药": {
+    "en": "Track medications without an account",
+    "ko": "로그인 없이 복약을 기록하세요"
+  },
+  "准备中": {
+    "en": "Coming soon",
+    "ko": "준비 중"
+  },
+  "偏好设置": {
+    "en": "Preferences",
+    "ko": "환경 설정"
+  },
+  "数据与支持": {
+    "en": "Data and support",
+    "ko": "데이터 및 지원"
+  },
+  "数据管理": {
+    "en": "Manage data",
+    "ko": "데이터 관리"
+  },
+  "云端数据": {
+    "en": "Cloud data",
+    "ko": "클라우드 데이터"
+  },
+  "关于 Mediary": {
+    "en": "About Mediary",
+    "ko": "Mediary 정보"
+  },
+  "在手机上设置": {
+    "en": "Set up on your phone",
+    "ko": "휴대폰에서 설정"
+  },
+  "已开启": {
+    "en": "On",
+    "ko": "켜짐"
+  },
+  "未开启": {
+    "en": "Off",
+    "ko": "꺼짐"
+  },
+  "需要检查": {
+    "en": "Needs attention",
+    "ko": "확인 필요"
+  },
+  "访客数据与账号云端数据独立保存": {
+    "en": "Guest and account data are stored separately",
+    "ko": "게스트 데이터와 계정 데이터는 별도로 저장돼요"
+  },
+  "返回账号设置": {
+    "en": "Back to account settings",
+    "ko": "계정 설정으로 돌아가기"
+  },
+  "新旧邮箱确认": {
+    "en": "Confirm both emails",
+    "ko": "두 이메일 인증"
+  }
+}

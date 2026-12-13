@@ -1,0 +1,4 @@
+import {defineConfig} from '@playwright/test';
+// A separate test-only Expo process injects dummy public configuration.
+// Playwright intercepts every backend request; it never contacts a real account.
+export default defineConfig({testDir:'./cloud-e2e',timeout:240000,workers:1,use:{baseURL:'http://127.0.0.1:8083',channel:'msedge',headless:true,locale:'zh-CN',viewport:{width:440,height:900},trace:'retain-on-failure'},outputDir:'artifacts/cloud-e2e',reporter:'list',webServer:{command:'powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/preview.ps1 -Port 8083',url:'http://127.0.0.1:8083',timeout:180000,reuseExistingServer:false,env:{EXPO_PUBLIC_SUPABASE_URL:'http://127.0.0.1:56889',EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY:'sb_publishable_test_only_no_real_backend',EXPO_NO_TELEMETRY:'1'}}});

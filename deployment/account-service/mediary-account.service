@@ -1,0 +1,21 @@
+[Unit]
+Description=Midiary account lifecycle and SES mail adapter
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/mediary-supabase/account-service
+Environment=MEDIARY_ACCOUNT_CONFIG=/opt/mediary-supabase/secrets/account-service.json
+ExecStart=/opt/mediary-supabase/account-venv/bin/gunicorn --bind 127.0.0.1:8091 --workers 1 --threads 2 --timeout 40 app:load_app()
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/mediary-supabase/account-service/state
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+import type {Plan, MedicationRecord, Timezone} from './shared';
+export type LanguagePreference='system'|'zh'|'en'|'ko';
+export type Receipt={id:string;fingerprint:string};
+export type State={schemaVersion:1;plans:Plan[];records:MedicationRecord[];timezone:Timezone;consent:boolean;languagePreference:LanguagePreference;remindersEnabled:boolean;groupReceipts:Receipt[];slotReceipts:Receipt[];importReceipts:Receipt[]};
+export type Action='consent'|'language'|'reminders'|'addGroup'|'importPlans'|'updateSlot'|'deleteSlot'|'updatePlan'|'deletePlan'|'setActive'|'toggle'|'markGroup'|'mark'|'clear';
+export type Row=Plan & {planId:string;time:string;date:string;status:''|'taken'|'skipped';dueToday:boolean};
+export type Slot<T=Row>={time:string;medicines:T[]};
+export type Job={dueAt:number;date:string;time:string;medicines:{id:string;name:string;dose:string}[]};
+export const KEY:string;
+export function createState(zone?:Timezone):State;
+export function normalizeState(raw:unknown,now?:number,zone?:Timezone):State;
+export function applyAction(state:State,action:Action,input?:unknown,now?:number,makeId?:()=>string):State;
+export function makeRepository(storage:{getItem(key:string):Promise<string|null>;setItem(key:string,value:string):Promise<void>},options?:{now?:()=>number;zone?:()=>Timezone;makeId?:()=>string;lock?:<T>(fn:()=>Promise<T>)=>Promise<T>}):{load():Promise<State>;mutate(action:Action,input?:unknown):Promise<State>};
+export function viewModel(state:State,now?:number):{date:string;todaySlots:Slot[];planSlots:Slot[];otherSlots:Slot[];taken:number;skipped:number;total:number;history:{date:string;slots:Slot<MedicationRecord>[] }[]};
+export function reminderJobs(state:State,now?:number,limit?:number,horizonDays?:number):Job[];
