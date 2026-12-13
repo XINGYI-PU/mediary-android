@@ -2,7 +2,7 @@
 
 按时间安排用药计划，记录每次服用或跳过的情况，按日期回看历史。支持中文、English 和 한국어。
 
-**[下载 Mediary 0.3.0 体验版 APK](https://github.com/XINGYI-PU/mediary-android/releases/download/v0.3.0-preview/Mediary-0.3.0-preview.apk)** · [版本说明与校验文件](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview) · [微信小程序源码](https://github.com/XINGYI-PU/mediary-miniprogram)
+**[下载 Mediary 0.3.0 体验版 APK](https://github.com/XINGYI-PU/mediary-android/releases/download/v0.3.0-preview/Mediary-0.3.0-preview.apk)** · [版本说明与校验文件](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview) · [微信扫码打开](#微信访问)
 
 | 项目 | 详情 |
 | --- | --- |
@@ -28,8 +28,14 @@
 
 在 Windows 下载目录中运行 `Get-FileHash .\Mediary-0.3.0-preview.apk -Algorithm SHA256`，与上方摘要比对。若不一致，请勿安装。
 
-## 微信小程序与许可
+## 微信访问
 
-[Medic日记 · 微信小程序](https://github.com/XINGYI-PU/mediary-miniprogram#微信访问) 的访问方式待补充，小程序源码采用 MIT 许可证。
+用微信「扫一扫」扫描下方小程序码，打开 **Medic日记**。如果正在手机上浏览，可先[保存小程序码](https://raw.githubusercontent.com/XINGYI-PU/mediary-miniprogram/main/docs/miniprogram/wechat-code.jpg)，再从微信「扫一扫」的相册中选取图片。
+
+<img src="https://raw.githubusercontent.com/XINGYI-PU/mediary-miniprogram/main/docs/miniprogram/wechat-code.jpg" alt="Medic日记微信小程序码" width="260" />
+
+## 许可
+
+[微信小程序源码](https://github.com/XINGYI-PU/mediary-miniprogram)采用 MIT 许可证。
 
 **Mediary Android 应用闭源。** 本仓库仅提供安装包、校验文件与使用说明。小程序的 MIT 许可证不适用于整个 Android 应用。第三方组件及复用的开源代码保留各自许可。
