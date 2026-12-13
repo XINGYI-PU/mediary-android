@@ -1,32 +1,78 @@
-# Mediary · Android 私有开发仓库
+<p align="center">
+  <img src="docs/readme/wordmark.svg" width="266" alt="Mediary" />
+</p>
 
-按时间安排用药计划，记录每次服用或跳过的情况，按日期回看历史。支持中文、English 和 한국어。
+<h3 align="center">Mediary · Android 应用</h3>
 
-**[下载 Mediary 0.3.0 体验版 APK](https://github.com/XINGYI-PU/mediary-android/releases/download/v0.3.0-preview/Mediary-0.3.0-preview.apk)** · [版本说明与校验文件](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview) · [微信扫码打开](#微信访问)
+<p align="center">用访客模式在本机记录，或登录账号在线管理用药计划。</p>
 
-| 项目 | 详情 |
-| --- | --- |
-| Android | 7.0（API 24）及以上，arm64-v8a 或 x86_64 |
-| 安装包 | 65.3 MiB（68,485,885 字节），构建于 2026-10-30 |
-| 应用标识 | `com.medidiary.app` · versionCode 3 |
-| 签名 | 开发证书，APK 签名方案 v2 |
+<p align="center">
+  <a href="#下载安装"><strong>下载安装</strong></a> · <a href="#使用指南">使用指南</a> · <a href="#开发环境">开发环境</a> · <a href="#后端部署">后端部署</a> · <a href="#微信访问">微信访问</a> · <a href="#许可">许可</a>
+</p>
 
-## 私有源码与部署文件
+<p align="center">
+  <a href="https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview"><img src="docs/readme/apk.svg" alt="APK · 0.3.0 preview" /></a>
+  <a href="https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview"><img src="docs/readme/android.svg" alt="Android · 7.0+" /></a>
+  <a href="https://github.com/XINGYI-PU/mediary-android"><img src="docs/readme/access.svg" alt="Source · Private" /></a>
+</p>
 
-本仓库仅对获授权成员开放。上方 APK 是 2026-10-30 的体验版，当前源码包含此后的修改。下载历史安装包请使用 [Release 附件](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)。
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
-| 路径 | 内容 |
-| --- | --- |
-| [mobile/](mobile/README.md) | Expo、React Native 和 TypeScript 应用，含资源、自动化测试、构建脚本及 Android 原生工程 |
-| [mobile/modules/](mobile/modules/) | 精确闹钟权限原生模块 |
-| [mobile/backend/](mobile/backend/README.md) | Supabase 本地开发配置、启动脚本和[云端接入说明](mobile/backend/CLOUD-SETUP.md) |
-| [数据库迁移](mobile/backend/supabase/migrations/20261013000100_mediary_modes.sql) | PostgreSQL 表、行级访问策略和原子写入函数 |
-| [deployment/account-service/](deployment/account-service/README.md) | Python 账号服务、测试、配置生成脚本和 systemd 服务文件 |
-| [deployment/email-templates/](deployment/email-templates/README.md) | 注册验证、找回密码和变更邮箱模板 |
+**体验版可以公开下载。** 向他人分享时，请使用[公开下载页](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview)。本仓库包含 Android 客户端与后端源码，仅对获授权成员开放。
 
-### 开发与验证
+## 下载安装
 
-在仓库根目录执行以下命令。访客模式可在未配置云端时使用。
+**[下载 Mediary 0.3.0 体验版 APK](https://github.com/XINGYI-PU/mediary-miniprogram/releases/download/android-v0.3.0-preview/Mediary-0.3.0-preview.apk)** · 65.3 MiB · [版本说明](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview) · [SHA-256 校验文件](https://github.com/XINGYI-PU/mediary-miniprogram/releases/download/android-v0.3.0-preview/SHA256SUMS.txt)
+
+| 项目     | 详情                                                 |
+| -------- | ---------------------------------------------------- |
+| 系统     | Android 7.0（API 24）及以上，`arm64-v8a` 或 `x86_64` |
+| 应用标识 | `com.medidiary.app` · versionCode 3                  |
+| 构建     | 2026-10-30 · 开发证书 · APK 签名方案 v2              |
+
+下载并校验 `.apk` 文件，再按 Android 提示安装。如果遇到签名冲突，请保留原应用，卸载可能丢失访客记录。[仓库内的体验版](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)与公开下载的文件一致。当前源码包含该构建之后的修改。
+
+<details>
+<summary><strong>如何校验安装包？</strong></summary>
+
+在下载目录中打开 PowerShell，运行以下命令。将结果与下方的 SHA-256 比对，忽略字母大小写。如果不一致，请勿安装。
+
+```powershell
+Get-FileHash .\Mediary-0.3.0-preview.apk -Algorithm SHA256
+```
+
+```text
+2a77fa47b9807d62dc646d912ccab2572d20452fec970db5b58aa86d6eeb8876
+```
+
+</details>
+
+## 使用指南
+
+<details>
+<summary><strong>按时段记录用药</strong></summary>
+
+在「计划」中为同一时间添加多种药品，分别填写剂量。在「今日」确认服用或跳过，已记录的剂量会保留。按日期查看历史时，能看到当时的药名、剂量、备注和记录时间。
+
+</details>
+
+<details>
+<summary><strong>选择访客模式或账号模式</strong></summary>
+
+首次使用时请阅读隐私说明。访客模式无需注册，数据保存在本机 SQLite 中。账号模式使用邮箱登录，读写需要联网。登录不会上传或合并访客记录，退出后可继续查看本机数据。
+
+</details>
+
+<details>
+<summary><strong>开启提醒与切换语言</strong></summary>
+
+开启提醒前，请检查系统通知权限。Android 12 及以上版本还需检查精确闹钟权限。界面可跟随系统，也可选中文、英文或韩文。体验版的原生邮件回调和提醒送达仍需真机验证，请勿仅依赖应用提醒。
+
+</details>
+
+## 开发环境
+
+安装 Node.js 和 npm 后，在仓库根目录运行以下命令。访客模式可在未配置云端服务时使用。
 
 ```sh
 cd mobile
@@ -36,37 +82,44 @@ npm run lint
 npm test
 ```
 
-启用账号模式时，按 [环境变量示例](mobile/.env.example) 在本机创建 `mobile/.env.local`，仅填写客户端可公开的配置。服务器凭据须单独配置。仓库不含线上数据库、用户数据、签名密钥或本机环境文件。Android 构建前需在本机准备与 Gradle 配置匹配的开发签名文件 `mobile/android/app/debug.keystore`。
+在 `mobile/` 下运行 `npm run web` 可在 Windows 上预览。构建 Android 前，按[客户端说明](mobile/README.md)配置 JDK 和 Android SDK，并在本机准备符合 Gradle 配置的 `mobile/android/app/debug.keystore`。
 
-在 Python 虚拟环境中切换至 `deployment/account-service/`，运行 `python -m pip install -r requirements.txt` 和 `python -m unittest test_app`。部署前请核对已有数据库的迁移记录及邮件服务配置。
+<details>
+<summary><strong>源码目录与共享文件</strong></summary>
 
-`cloudfunctions/api/domain.js` 和 `miniprogram/utils/locales.js` 是共享规则和翻译的快照，用于测试与手动同步。许可见 [SHARED-LICENSE.txt](SHARED-LICENSE.txt)。Expo 原始许可见 [mobile/LICENSE](mobile/LICENSE)。
+| 路径                                                                              | 内容                                                          |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [mobile/](mobile/README.md)                                                       | Expo、React Native、TypeScript 客户端，含原生工程、资源和测试 |
+| [mobile/modules/](mobile/modules/)                                                | Android 精确闹钟权限模块                                      |
+| [mobile/backend/](mobile/backend/README.md)                                       | Supabase 开发环境和启动脚本                                   |
+| [数据库迁移](mobile/backend/supabase/migrations/20261013000100_mediary_modes.sql) | PostgreSQL 表、行级访问策略和原子写入函数                     |
+| [账号服务](deployment/account-service/README.md)                                  | Python 服务、测试、配置脚本和 systemd 服务文件                |
+| [邮件模板](deployment/email-templates/README.md)                                  | 注册验证、找回密码和变更邮箱                                  |
 
-## 安装与使用
+`cloudfunctions/api/domain.js` 和 `miniprogram/utils/locales.js` 是供测试和手动同步使用的共享规则与翻译快照。
 
-1. 下载上方的 `.apk` 文件。GitHub 自动生成的 Source code 压缩包只含发布说明。
-2. 核对文件的 SHA-256，打开 APK 并按 Android 提示安装。如果遇到签名冲突，请保留已有应用，直接卸载可能丢失访客记录。
-3. 首次打开后阅读隐私说明。访客模式将记录保存在本机，账号模式需要联网。登录不会自动合并或上传访客数据。
-4. 在「计划」中添加药品和时间，在「今日」记录服用或跳过。开启提醒前请检查系统通知和闹钟权限。
+</details>
 
-体验版使用开发签名，原生邮件回调与实际提醒送达仍待真机验证。请勿仅依赖应用提醒。
+## 后端部署
 
-## 文件校验
+按[云端接入说明](mobile/backend/CLOUD-SETUP.md)配置账号模式。参考[环境变量示例](mobile/.env.example)创建 `mobile/.env.local`，只填入客户端可公开的配置。服务器凭据单独保管。此仓库不含线上数据库、用户数据、签名密钥或本机环境文件。
 
-```text
-2a77fa47b9807d62dc646d912ccab2572d20452fec970db5b58aa86d6eeb8876  Mediary-0.3.0-preview.apk
+在 Python 虚拟环境中，从仓库根目录运行以下命令。部署前核对数据库迁移记录和邮件服务配置。
+
+```sh
+cd deployment/account-service
+python -m pip install -r requirements.txt
+python -m unittest test_app
 ```
-
-在 Windows 下载目录中运行 `Get-FileHash .\Mediary-0.3.0-preview.apk -Algorithm SHA256`，与上方摘要比对。若不一致，请勿安装。
 
 ## 微信访问
 
-用微信「扫一扫」扫描下方小程序码，打开 **Medic日记**。如果正在手机上浏览，可先[保存小程序码](https://raw.githubusercontent.com/XINGYI-PU/mediary-miniprogram/main/docs/miniprogram/wechat-code.jpg)，再从微信「扫一扫」的相册中选取图片。
+<p align="center">
+  <a href="https://raw.githubusercontent.com/XINGYI-PU/mediary-miniprogram/main/docs/miniprogram/wechat-code.jpg"><img src="https://raw.githubusercontent.com/XINGYI-PU/mediary-miniprogram/main/docs/miniprogram/wechat-code.jpg" width="210" alt="Medic日记微信小程序码" /></a>
+</p>
 
-<img src="https://raw.githubusercontent.com/XINGYI-PU/mediary-miniprogram/main/docs/miniprogram/wechat-code.jpg" alt="Medic日记微信小程序码" width="260" />
+用微信「扫一扫」打开 **Medic日记**。在手机上浏览时，先[保存小程序码](https://raw.githubusercontent.com/XINGYI-PU/mediary-miniprogram/main/docs/miniprogram/wechat-code.jpg)，再打开微信「扫一扫」，从相册选取图片。
 
 ## 许可
 
-[微信小程序源码](https://github.com/XINGYI-PU/mediary-miniprogram)采用 MIT 许可证。
-
-**Mediary Android 应用闭源。** 未经授权请勿分发应用源码或服务器配置。小程序的 MIT 许可证不适用于整个 Android 应用。第三方组件及复用的开源代码保留各自许可。
+**Mediary Android 应用闭源。** 未经授权请勿分发源码或服务器配置。[微信小程序](https://github.com/XINGYI-PU/mediary-miniprogram)采用 MIT 许可证。共享代码和 Expo 的许可分别见 [SHARED-LICENSE.txt](SHARED-LICENSE.txt) 和 [mobile/LICENSE](mobile/LICENSE)。第三方组件保留各自许可。

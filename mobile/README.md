@@ -1,6 +1,6 @@
 # Mediary · 访客与用户双模式
 
-> **闭源开发目录** · Android 安装包和说明发布在 [mediary-android](https://github.com/XINGYI-PU/mediary-android)。私有仓库包含源码和部署文件，APK 与校验文件仅供获授权用户通过 Release 下载。当前[体验版](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)使用 2026-10-30 的开发签名构建。微信小程序的 MIT 许可仅覆盖相应开源内容。此目录的 LICENSE 保留 Expo 原始许可声明。
+> **闭源开发目录** · Android 安装包和说明发布在 [mediary-android](https://github.com/XINGYI-PU/mediary-android)。私有仓库包含源码和部署文件，[APK 与校验文件](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview) 同时在小程序仓库公开提供。当前[体验版](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)使用 2026-10-30 的开发签名构建。微信小程序的 MIT 许可仅覆盖相应开源内容。此目录的 LICENSE 保留 Expo 原始许可声明。
 
 React Native 0.86 / Expo SDK 57 / TypeScript / Expo Router。App 显示名称为 Mediary，Android 应用标识保持 com.medidiary.app。
 
