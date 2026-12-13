@@ -1,6 +1,6 @@
 # Mediary · 访客与用户双模式
 
-> **闭源开发目录** · Android 安装包和说明发布在 [mediary-android](https://github.com/XINGYI-PU/mediary-android)。私有仓库包含源码和部署文件，[APK 与校验文件](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview) 同时在小程序仓库公开提供。当前[体验版](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)使用 2026-10-30 的开发签名构建。微信小程序的 MIT 许可仅覆盖相应开源内容。此目录的 LICENSE 保留 Expo 原始许可声明。
+> **开源 Android 客户端** · [源码与 MIT 许可证](https://github.com/XINGYI-PU/mediary-android) · [APK 与校验文件](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)。体验版构建于 2026-10-30，使用开发签名。此目录的 [LICENSE](LICENSE) 保留 Expo 原始许可声明。
 
 React Native 0.86 / Expo SDK 57 / TypeScript / Expo Router。App 显示名称为 Mediary，Android 应用标识保持 com.medidiary.app。
 
@@ -25,7 +25,7 @@ React Native 0.86 / Expo SDK 57 / TypeScript / Expo Router。App 显示名称为
 ## Windows 本地预览
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\Administrator\Desktop\药盒助手\mobile'
+Set-Location -LiteralPath '.\mobile'
 npm.cmd run preview
 ```
 
@@ -98,7 +98,7 @@ npx.cmd playwright test --config playwright.cloud.config.ts
 
 ## 本机构建环境
 
-JDK优先读取JAVA_HOME，再读未提交的 .android-env.json。当前为独立微软JDK17。专属构建目录 C:\md-bafdd06f 有项目归属标记；源码一直在 mobile。构建使用同一短物理目录，避免中文、260字符限制及映射盘跨根冲突。原生目录由 Expo prebuild 自动生成，不手改。
+JDK优先读取JAVA_HOME，再读未提交的 .android-env.json。当前为独立微软JDK17。构建脚本使用带项目归属标记的短路径；源码一直在 mobile。构建使用同一短物理目录，避免中文、260字符限制及映射盘跨根冲突。原生目录由 Expo prebuild 自动生成，不手改。
 
 Kotlin in-process、4GB堆、2GB Metaspace、最多4个worker、单次Gradle进程。Metro从实际源码目录运行，IPv4优先，保留热更新。
 

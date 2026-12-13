@@ -1,10 +1,6 @@
 # Mediary 云端模式接入
 
-账号生命周期增量代码（2026-10-28）已准备：邮件重发、找回密码、修改邮箱、注销。服务器尚需部署，见 [账号服务部署说明](../../deployment/account-service/README.md)。不要把本地模拟测试通过视为线上已启用。
-
-当前状态（2026-10-28）：沿用腾讯云现有自建 Supabase，地址为 `https://api.xingyipu.online`，无需创建新项目或重复部署。已将用户提供的客户端 anon key 写入未提交的 `mobile/.env.local`，本地角色与有效期检查通过；实际 `/auth/v1/settings` 返回 HTTP 200，邮箱登录启用、注册开放、邮箱自动确认关闭。此次 `/healthz` 请求连接被重置，未确认该端点状态。App 发起注册、收信、原生 PKCE 回调、会话恢复和真实云端读写仍待手机验收。此前服务器注册、发信、邮箱确认和密码登录成功来自用户交接记录。
-
-下方“创建和配置 Supabase”为初始部署参考，不适用于重新搭建当前服务。现有邮件 Hook 使用腾讯云 SES 模板，并限定 `medidiary://auth/callback`；不要照搬下面的托管项目配置或添加浏览器回调。
+访客模式可独立运行。账号模式需要自己的 Supabase 实例。使用自托管实例和腾讯云 SES 时，请同时阅读[账号服务部署说明](../../deployment/account-service/README.md)。
 
 ## 创建和配置 Supabase
 
@@ -27,11 +23,11 @@ EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY=你的客户端publishable_key
 重启项目 Expo 预览：
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\Administrator\Desktop\药盒助手\mobile'
+Set-Location -LiteralPath '.\mobile'
 npm.cmd run preview
 ```
 
-原生包内的配置在构建时写入；更改配置后重新执行 `npm.cmd run android:preview` 并安装新包。未配置云项目的当前 APK 仍然只能实际使用访客业务。本机 Docker 栈只用于开发，不能替代公网云服务。
+原生包内的配置在构建时写入；更改配置后重新执行 `npm.cmd run android:preview` 并安装新包。未配置云端时可使用访客模式。本机 Docker 栈只用于开发，不能替代公网云服务。
 
 ## 使用与验收
 

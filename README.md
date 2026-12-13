@@ -13,12 +13,12 @@
 <p align="center">
   <a href="https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview"><img src="docs/readme/apk.svg" alt="APK · 0.3.0 preview" /></a>
   <a href="https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview"><img src="docs/readme/android.svg" alt="Android · 7.0+" /></a>
-  <a href="https://github.com/XINGYI-PU/mediary-android"><img src="docs/readme/access.svg" alt="Source · Private" /></a>
+  <a href="LICENSE"><img src="docs/readme/access.svg" alt="License · MIT" /></a>
 </p>
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
-**The preview is publicly available.** Share the [public download page](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview) with others. Access to this repository, including the Android client and backend source, is limited to authorized members.
+**The preview is publicly available.** Share the [public download page](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview) with others. The Android client, account service and database deployment templates are open source under the [MIT License](LICENSE).
 
 ## Installation
 
@@ -30,7 +30,7 @@
 | Application ID | `com.medidiary.app` · versionCode 3                            |
 | Build          | 2026-10-30 · Development certificate · APK Signature Scheme v2 |
 
-Download and verify the `.apk` file, then follow the Android installation prompts. If signatures conflict, keep the existing app installed to avoid losing guest records. The [private release](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview) matches the public download. The current source includes changes made after that build.
+Download and verify the `.apk` file, then follow the Android installation prompts. If signatures conflict, keep the existing app installed to avoid losing guest records. The [original Android release](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview) matches the public download. The current source includes changes made after that build.
 
 <details>
 <summary><strong>How do I verify the APK?</strong></summary>
@@ -104,12 +104,12 @@ On Windows, run `npm run web` from `mobile/` for a browser preview. Before build
 
 Follow the [cloud setup guide](mobile/backend/CLOUD-SETUP.md) for account mode. Create `mobile/.env.local` from the [environment example](mobile/.env.example) using only client-safe values. Keep server credentials separate. This repository excludes production databases, user data, signing keys and local environment files.
 
-With a Python virtual environment active, run these commands from the repository root. Check the database migration history and email service settings before deployment.
+With a Python virtual environment active, run these commands from the repository root. Before deployment, check your migration history, replace `api.example.com` in the email templates and configure your own sender and template IDs in the [account service](deployment/account-service/README.md).
 
 ```sh
 cd deployment/account-service
 python -m pip install -r requirements.txt
-python -m unittest test_app
+python -m unittest test_app test_configure
 ```
 
 <a name="微信访问"></a>
@@ -124,4 +124,4 @@ Scan the code in WeChat to open **Medic Diary**. On your phone, [save the image]
 
 ## License
 
-**Mediary for Android is closed source.** Do not distribute source code or server configuration without authorization. The [WeChat Mini Program](https://github.com/XINGYI-PU/mediary-miniprogram) uses the MIT License. See [SHARED-LICENSE.txt](SHARED-LICENSE.txt) for shared code and [mobile/LICENSE](mobile/LICENSE) for Expo. Third-party components retain their own licenses.
+Mediary for Android and its backend are available under the [MIT License](LICENSE). Keep the copyright and license notices when redistributing the software. The [WeChat Mini Program](https://github.com/XINGYI-PU/mediary-miniprogram) uses the MIT License. See [SHARED-LICENSE.txt](SHARED-LICENSE.txt) for shared code and [mobile/LICENSE](mobile/LICENSE) for Expo. Third-party components retain their own licenses.

@@ -28,7 +28,7 @@ Expo 在本机运行；此目录使用固定版本的 Supabase CLI 管理 Docker
 在 PowerShell 中执行：
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\Administrator\Desktop\药盒助手\mobile\backend'
+Set-Location -LiteralPath '.\mobile\backend'
 npm.cmd ci
 npm.cmd run check
 npm.cmd run start

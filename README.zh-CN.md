@@ -13,12 +13,12 @@
 <p align="center">
   <a href="https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview"><img src="docs/readme/apk.svg" alt="APK · 0.3.0 preview" /></a>
   <a href="https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview"><img src="docs/readme/android.svg" alt="Android · 7.0+" /></a>
-  <a href="https://github.com/XINGYI-PU/mediary-android"><img src="docs/readme/access.svg" alt="Source · Private" /></a>
+  <a href="LICENSE"><img src="docs/readme/access.svg" alt="License · MIT" /></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-**体验版可以公开下载。** 向他人分享时，请使用[公开下载页](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview)。本仓库包含 Android 客户端与后端源码，仅对获授权成员开放。
+**体验版可以公开下载。** 向他人分享时，请使用[公开下载页](https://github.com/XINGYI-PU/mediary-miniprogram/releases/tag/android-v0.3.0-preview)。Android 客户端、账号服务和数据库部署模板均采用 [MIT 许可证](LICENSE) 开源。
 
 ## 下载安装
 
@@ -30,7 +30,7 @@
 | 应用标识 | `com.medidiary.app` · versionCode 3                  |
 | 构建     | 2026-10-30 · 开发证书 · APK 签名方案 v2              |
 
-下载并校验 `.apk` 文件，再按 Android 提示安装。如果遇到签名冲突，请保留原应用，卸载可能丢失访客记录。[仓库内的体验版](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)与公开下载的文件一致。当前源码包含该构建之后的修改。
+下载并校验 `.apk` 文件，再按 Android 提示安装。如果遇到签名冲突，请保留原应用，卸载可能丢失访客记录。[Android 原始发布包](https://github.com/XINGYI-PU/mediary-android/releases/tag/v0.3.0-preview)与公开下载的文件一致。当前源码包含该构建之后的修改。
 
 <details>
 <summary><strong>如何校验安装包？</strong></summary>
@@ -104,12 +104,12 @@ npm test
 
 按[云端接入说明](mobile/backend/CLOUD-SETUP.md)配置账号模式。参考[环境变量示例](mobile/.env.example)创建 `mobile/.env.local`，只填入客户端可公开的配置。服务器凭据单独保管。此仓库不含线上数据库、用户数据、签名密钥或本机环境文件。
 
-在 Python 虚拟环境中，从仓库根目录运行以下命令。部署前核对数据库迁移记录和邮件服务配置。
+在 Python 虚拟环境中，从仓库根目录运行以下命令。部署前核对数据库迁移记录，替换邮件模板中的 `api.example.com`，并按[账号服务说明](deployment/account-service/README.md)配置自己的发件地址和模板编号。
 
 ```sh
 cd deployment/account-service
 python -m pip install -r requirements.txt
-python -m unittest test_app
+python -m unittest test_app test_configure
 ```
 
 ## 微信访问
@@ -122,4 +122,4 @@ python -m unittest test_app
 
 ## 许可
 
-**Mediary Android 应用闭源。** 未经授权请勿分发源码或服务器配置。[微信小程序](https://github.com/XINGYI-PU/mediary-miniprogram)采用 MIT 许可证。共享代码和 Expo 的许可分别见 [SHARED-LICENSE.txt](SHARED-LICENSE.txt) 和 [mobile/LICENSE](mobile/LICENSE)。第三方组件保留各自许可。
+Mediary Android 应用及后端采用 [MIT 许可证](LICENSE)。再分发时请保留版权声明和许可文本。[微信小程序](https://github.com/XINGYI-PU/mediary-miniprogram)采用 MIT 许可证。共享代码和 Expo 的许可分别见 [SHARED-LICENSE.txt](SHARED-LICENSE.txt) 和 [mobile/LICENSE](mobile/LICENSE)。第三方组件保留各自许可。

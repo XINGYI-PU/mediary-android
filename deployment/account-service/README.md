@@ -1,18 +1,19 @@
-# 账号功能部署与验收（2026-10-28）
+# 账号服务部署与验收
 
-本地代码已包含：注册验证邮件重发、找回密码 / 设置新密码、双邮箱确认变更、密码复核后永久注销。这里是现有腾讯云部署的增量升级，不重建 Supabase，不重置数据库。
+本例面向已有的自托管 Supabase，支持重发验证邮件、找回密码、变更邮箱和账号注销。文中的域名、目录、服务端口均为示例。部署前请按自己的环境调整。
 
-**尚未部署到服务器，也未真实发送新类型邮件。** 本地浏览器测试使用拦截的假后端，不能代替手机、SES 和线上数据库验收。APK 未重新打包。
+## 1. 配置发件地址和模板
 
-## 1. 邮件模板
+先将[邮件模板](../email-templates/README.md)中的 `api.example.com` 替换为自己的 Auth 域名，再使用自己的腾讯云 SES 账号申请模板。在服务器的 `/opt/mediary-supabase/.env` 文件中配置以下字段。将示例值替换为已验证的发件地址及审核通过的模板编号。
 
-用户最新腾讯云 SES 中国香港控制台截图已确认以下模板全部审核通过，`configure.py` 已填入对应 ID，无需重复提交：
+```dotenv
+SES_FROM_EMAIL="Mediary <noreply@example.com>"
+SES_SIGNUP_ID=
+SES_RECOVERY_ID=
+SES_EMAIL_CHANGE_ID=
+```
 
-- 注册验证：`226040`，保留现有模板。
-- `password-recovery.html`：找回密码，`228165`。
-- `email-change.html`：变更邮箱，`228166`；旧邮箱和新邮箱共用此模板。
-
-固定链接域名为 `https://api.xingyipu.online/auth/v1/verify`，唯一变量为 `confirmation_query`。不要把完整链接改为变量。模板通过审核不代表新服务已经部署。
+服务器还需单独配置 `SERVICE_ROLE_KEY`、`secrets/tencent-ses.json` 和 `secrets/send-email-hook.secret`。不要把这些值写进客户端或提交到仓库。
 
 ## 2. 上传代码、创建新服务
 
@@ -26,11 +27,11 @@ install -d -m 700 account-service/state
 python3 -m venv account-venv
 account-venv/bin/pip install -r account-service/requirements.txt
 cd account-service
-../account-venv/bin/python -m unittest -v test_app.py
+../account-venv/bin/python -m unittest -v test_app.py test_configure.py
 ../account-venv/bin/python configure.py
 ```
 
-`configure.py` 已内置审核通过的模板 ID，从现有 `.env` 读取 `SERVICE_ROLE_KEY`，以 0600 权限生成 `secrets/account-service.json`。它不打印密钥、不修改原 `.env`、不覆盖已有配置。只在服务器本机运行；不要把生成的 JSON 发到聊天或 App。它沿用 `secrets/tencent-ses.json` 的 `secretId/secretKey` 和现有 Hook 签名文件。
+`configure.py` 从服务器的 `.env` 读取发件地址、模板编号及 `SERVICE_ROLE_KEY`，以 0600 权限生成 `secrets/account-service.json`。它不打印密钥、不修改原 `.env`、不覆盖已有配置。只在服务器本机运行；不要把生成的 JSON 发到聊天或 App。它沿用 `secrets/tencent-ses.json` 的 `secretId/secretKey` 和现有 Hook 签名文件。
 
 配置默认 Auth 网关为 `http://127.0.0.1:8000/auth/v1`。确保与现有网关路径一致。确认现有 Compose 中 Auth 的 `GOTRUE_MAILER_SECURE_EMAIL_CHANGE_ENABLED` 为 `true`；若需要改动，应在现有覆盖文件中设置后仅重建 Auth 服务，保持已有邮件 Hook 设置不变。不关闭安全邮箱变更。
 
@@ -47,7 +48,7 @@ curl --fail http://127.0.0.1:8091/healthz
 
 ## 3. 接入现有 Caddy
 
-先备份 `/opt/mediary-proxy` 中实际使用的 Caddyfile。只修改现有 `api.xingyipu.online` 站点：
+先备份 `/opt/mediary-proxy` 中实际使用的 Caddyfile。只修改现有 `api.example.com` 站点：
 
 1. 把 `/hooks/send-email` 的原上游8090改为8091，保留原上游主机名 / IP。
 2. 增加精确路径 `/account/delete` 到同一8091上游；**保留完整路径**，不要使用会剥离路径的 `handle_path`。
@@ -69,7 +70,7 @@ handle /account/delete {
 未登录检查（应返回401，不触发删除）：
 
 ```bash
-curl -i -X POST https://api.xingyipu.online/account/delete \
+curl -i -X POST https://api.example.com/account/delete \
   -H 'Content-Type: application/json' -d '{}'
 ```
 
