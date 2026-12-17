@@ -21,6 +21,7 @@ google-services.json
 GoogleService-Info.plist
 secrets/
 state/
+!/mobile/src/state/
 .venv/
 __pycache__/
 *.pyc
